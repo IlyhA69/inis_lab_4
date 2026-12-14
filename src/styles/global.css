@@ -1,0 +1,27 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--цвет-фон);
+  color: var(--цвет-текст);
+  font-family: var(--шрифт-текст);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--шрифт-заголовок);
+  line-height: 1.25;
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
